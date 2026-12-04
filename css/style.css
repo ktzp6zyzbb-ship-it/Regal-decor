@@ -216,6 +216,8 @@ h2 em, h1 em { font-style: italic; font-weight: 400; }
 .why-list i { color: var(--gold); font-size: 1.3rem; margin-top: 4px; width: 24px; text-align: center; }
 .why-list strong { display: block; color: #fff; font-size: 1.05rem; }
 .why-list span { opacity: .85; }
+.why-about { margin: 0 0 14px; font-size: 1.05rem; opacity: .92; }
+.why-about strong { color: #fff; }
 
 /* Estimate */
 .estimate { background: linear-gradient(var(--gold-pale), var(--cream)); }
